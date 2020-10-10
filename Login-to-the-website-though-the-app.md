@@ -1,5 +1,3 @@
-# How to login to the website though the app
-
 ### 1. Login with Discord in your default browser
 
 - Find the "Login" button on the end of the page:
