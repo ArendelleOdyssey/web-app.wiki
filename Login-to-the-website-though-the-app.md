@@ -8,7 +8,7 @@
 
 ### 2. Change password
 
-- Once logged, find the "Account settings" on the end of the page: ![settings](https://cdn.discordapp.com/attachments/662045195617042465/764781075033489418/unknown.png) 
+- Once logged, find the "Account settings" on the end of the page, and go in it: ![settings](https://cdn.discordapp.com/attachments/662045195617042465/764781075033489418/unknown.png) 
 
 - Find the "Generate password" button: 
 ![passwd](https://cdn.discordapp.com/attachments/662045195617042465/764609415139295252/unknown.png)
