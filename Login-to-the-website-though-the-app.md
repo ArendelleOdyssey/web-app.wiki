@@ -8,9 +8,7 @@
 
 ### 2. Change password
 
-- Get on your website dashboard: ![dash](https://cdn.discordapp.com/attachments/662045195617042465/764608285764091954/unknown.png)
-
-- On "Users" section, select "Profile": ![profile](https://cdn.discordapp.com/attachments/662045195617042465/764609280422182912/unknown.png)
+- Once logged, find the "Account settings" on the end of the page: ![settings](https://cdn.discordapp.com/attachments/662045195617042465/764781075033489418/unknown.png) 
 
 - Find the "Generate password" button: 
 ![passwd](https://cdn.discordapp.com/attachments/662045195617042465/764609415139295252/unknown.png)
